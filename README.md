@@ -26,14 +26,12 @@
 
 ## 🚀 Projetos em destaque
 
-<p>
-  <a href="https://github.com/renatomsantana/reroll"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=renatomsantana&repo=reroll&theme=tokyonight&hide_border=true" alt="Reroll" /></a>
-  <a href="https://github.com/renatomsantana/roteiro-no-mapa-demo"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=renatomsantana&repo=roteiro-no-mapa-demo&theme=tokyonight&hide_border=true" alt="Roteiro no Mapa" /></a>
-</p>
-<p>
-  <a href="https://github.com/renatomsantana/outerdle"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=renatomsantana&repo=outerdle&theme=tokyonight&hide_border=true" alt="Outerdle" /></a>
-  <a href="https://github.com/renatomsantana/recanto-download"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=renatomsantana&repo=recanto-download&theme=tokyonight&hide_border=true" alt="Página de download do Recanto" /></a>
-</p>
+| | Projeto | O que é |
+| :-: | --- | --- |
+| 💬 | [Recanto](https://renatomsantana.github.io/recanto-download/) | Chat, voz e tela para jogar com os amigos. App para Windows e versão no navegador |
+| 🎲 | [Reroll](https://github.com/renatomsantana/reroll) | Rolador de dados 3D para RPG, app desktop offline |
+| 🗺️ | [Roteiro no Mapa](https://github.com/renatomsantana/roteiro-no-mapa-demo) | Roteiro de viagem no mapa, em grupo, com diário de países, cidades e km rodados |
+| 🪐 | [Outerdle](https://github.com/renatomsantana/outerdle) | Jogo diário de adivinhar do Outer Wilds |
 
 ## 📊 Em números
 
@@ -41,8 +39,6 @@
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=renatomsantana&theme=tokyonight" alt="Linguagens por repositório" />
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=renatomsantana&theme=tokyonight" alt="Estatísticas" />
 </p>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=renatomsantana&theme=tokyo-night&hide_border=true" alt="Atividade no GitHub" width="100%" />
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=80&section=footer" alt="" width="100%" />
